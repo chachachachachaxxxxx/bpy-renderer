@@ -1,0 +1,17 @@
+#!/bin/zsh
+
+# 要使用的 conda 环境
+ENV_NAME="bpyrender"
+
+# 激活 conda
+# 注意：必须先 source conda.sh，否则无法调用 "conda activate"
+source ~/miniforge3/etc/profile.d/conda.sh
+
+# 激活你的环境
+conda activate $ENV_NAME
+
+# 运行 Python 程序
+python /home/wangxinxing/code/bpy-renderer/scripts/render_6ortho_cli.py "$@"
+
+# 退出环境（恢复为 base 或原来的）
+conda deactivate
